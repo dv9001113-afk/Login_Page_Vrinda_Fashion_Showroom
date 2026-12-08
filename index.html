@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vrinda Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="vrinda-fashion-emblem.png" />
+</head>
+<body>
+  <div class="border-shell">
+    <main class="auth-card" id="authCard">
+      <div class="curved-shape" aria-hidden="true"></div>
+      <div class="curved-shape2" aria-hidden="true"></div>
+
+      <section class="form-box login" aria-label="Sign in">
+        <span class="eyebrow anim" id="loginEyebrow" style="--D:0; --S:17;">Customer Sign In</span>
+        <h1 class="form-title anim" id="loginTitle" style="--D:1; --S:18;">Sign In</h1>
+        <form id="loginForm" aria-label="Customer sign in">
+          <div class="input-box anim" style="--D:2; --S:19;">
+            <input type="text" id="loginUsername" name="identifier" placeholder=" " required autocomplete="username" />
+            <label for="loginUsername">Email or username</label>
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21a8 8 0 0 0-16 0" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+
+          <div class="input-box anim" style="--D:3; --S:20;">
+            <input type="password" id="loginPassword" name="password" placeholder=" " required autocomplete="current-password" />
+            <label for="loginPassword">Password</label>
+            <button type="button" class="toggle-pw" data-target="loginPassword" aria-label="Show password" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="submit" class="btn-submit anim" style="--D:4; --S:21;">Sign In</button>
+
+          <p class="switch-row anim" style="--D:5; --S:22;">
+            Don't have an account?
+            <button type="button" class="switch-btn" id="toRegister">Sign Up</button>
+          </p>
+        </form>
+
+        <p class="switch-row anim" id="staffLoginLink" style="--D:6; --S:23;">
+          Showroom staff?
+          <button type="button" class="switch-btn" id="toStaff">Staff Sign In</button>
+        </p>
+
+        <form id="staffLoginForm" aria-label="Showroom staff sign in" hidden>
+          <div class="input-box">
+            <input type="email" id="staffEmail" name="email" placeholder=" " required autocomplete="username" />
+            <label for="staffEmail">Staff email</label>
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+
+          <div class="input-box">
+            <input type="password" id="staffPassword" name="password" placeholder=" " required autocomplete="current-password" />
+            <label for="staffPassword">Password</label>
+            <button type="button" class="toggle-pw" data-target="staffPassword" aria-label="Show password" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="submit" class="btn-submit">Staff Sign In</button>
+          <p class="switch-row">
+            Customer?
+            <button type="button" class="switch-btn" id="toCustomer">Customer Sign In</button>
+          </p>
+        </form>
+
+      </section>
+
+      <aside class="info-content login" aria-hidden="false">
+        <span class="gold-badge anim" style="--D:0; --S:17;">Vrinda Fashion</span>
+        <h2 class="gold-heading anim" style="--D:1; --S:18;">Welcome<br /><em>Back!</em></h2>
+        <p class="info-copy anim" style="--D:2; --S:19;">
+          Welcome back to Vrinda Fashion. Sign in to explore our latest collections and discover new styles.
+        </p>
+      </aside>
+
+      <section class="form-box register" aria-label="Create account" inert>
+        <span class="eyebrow anim" style="--D:17; --S:0;">Create Your Account</span>
+        <h1 class="form-title anim" style="--D:18; --S:1;">Create Account</h1>
+        <form id="registerForm">
+          <div class="input-box anim" style="--D:19; --S:2;">
+            <input type="text" id="regUsername" name="username" placeholder=" " required autocomplete="username" />
+            <label for="regUsername">Username</label>
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21a8 8 0 0 0-16 0" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </div>
+
+          <div class="input-box anim" style="--D:20; --S:3;">
+            <input type="email" id="regEmail" name="email" placeholder=" " required autocomplete="email" />
+            <label for="regEmail">Email</label>
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </div>
+
+          <div class="input-box anim" style="--D:21; --S:4;">
+            <input type="password" id="regPassword" name="password" placeholder=" " required autocomplete="new-password" />
+            <label for="regPassword">Password</label>
+            <button type="button" class="toggle-pw" data-target="regPassword" aria-label="Show password" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </button>
+          </div>
+
+          <button type="submit" class="btn-submit anim" style="--D:22; --S:5;">Create Account</button>
+
+          <p class="switch-row anim" style="--D:23; --S:6;">
+            Already have an account?
+            <button type="button" class="switch-btn" id="toLogin">Sign In</button>
+          </p>
+        </form>
+      </section>
+
+      <aside class="info-content register" aria-hidden="true">
+        <span class="gold-badge anim" style="--D:17; --S:0;">Vrinda Fashion</span>
+        <h2 class="gold-heading anim" style="--D:18; --S:1;"><em>Welcome!</em></h2>
+        <p class="info-copy anim" style="--D:19; --S:2;">
+          Create an account to discover new arrivals, explore our collection, and stay updated on showroom offers.
+        </p>
+      </aside>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
